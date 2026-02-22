@@ -1,0 +1,43 @@
+/* style.css - Cricket themed green gradient, centered card, responsive */
+:root{
+  --card-width: 420px;
+  --green-1: #0f9d58;
+  --green-2: #1db954;
+  --muted: #f3f6f2;
+}
+*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+body,html{height:100%;margin:0}
+.page{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg, #064e3b 0%, #0e9f6e 50%, #dff7e6 100%);
+  padding:20px;
+}
+.card{
+  width:100%;
+  max-width:var(--card-width);
+  background: rgba(255,255,255,0.95);
+  border-radius:12px;
+  padding:28px;
+  box-shadow: 0 8px 30px rgba(2,48,32,0.2);
+  text-align:left;
+}
+h1{margin:0 0 16px 0;color:#083;letter-spacing:0.2px}
+.form{display:flex;flex-direction:column;gap:12px}
+label{display:flex;flex-direction:column;font-size:14px;color:#234;padding:4px}
+input[type=number]{
+  padding:10px 12px;border-radius:8px;border:1px solid #cfead4;background:#fbfff9;font-size:15px
+}
+.btn{display:inline-block;margin-top:12px;padding:10px 14px;background:linear-gradient(90deg,var(--green-1),var(--green-2));color:white;border-radius:8px;border:none;text-decoration:none;text-align:center}
+.footer{margin-top:14px;text-align:center;color:#063;opacity:0.9;font-size:13px}
+.result-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #eee}
+.label{color:#556;font-weight:600}
+.value{color:#111}
+.outcome{font-weight:800;font-size:20px}
+.error{color:#8b0000;background:#ffecec;padding:10px;border-radius:8px}
+
+@media (max-width:480px){
+  .card{padding:18px;border-radius:10px}
+}

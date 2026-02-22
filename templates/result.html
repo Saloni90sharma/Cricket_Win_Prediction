@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <h1>Prediction Result</h1>
+
+        {% if error %}
+          <div class="error">{{ error }}</div>
+        {% else %}
+          <div class="result-row">
+            <div class="label">Outcome:</div>
+            <div class="value outcome {{ win_color}};">{{ win_text }}</div>
+          </div>
+
+          <div class="result-row">
+            <div class="label">Win Probability:</div>
+            <div class="value">{{ prob_percent }}%</div>
+          </div>
+
+          <div class="result-row">
+            <div class="label">Required Runs:</div>
+            <div class="value">{{ required_runs }}</div>
+          </div>
+
+          <div class="result-row">
+            <div class="label">Required Run Rate:</div>
+            <div class="value">{{ required_rr }}</div>
+          </div>
+
+          <div class="result-row">
+            <div class="label">Situation:</div>
+            <div class="value">{{ situation }}</div>
+          </div>
+
+        {% endif %}
+
+        <a href="/" class="btn">Back</a>
+      </div>
+      <footer class="footer">Cricket themed prediction • Logistic Regression</footer>
+    </div>
+  </body>
+  </html>
